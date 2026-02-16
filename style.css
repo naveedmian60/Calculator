@@ -142,7 +142,7 @@
 
         .btn-equal {
             grid-row: span 2;
-            height: auto;
+            height: 73px;
             background: #279ba8;
             color: #0a1d24;
             font-size: 3rem;
