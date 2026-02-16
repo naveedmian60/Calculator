@@ -15,7 +15,7 @@
         }
 
         .calculator {
-            background: rgba(18, 28, 36, 0.75);
+            background: rgba(24, 35, 44, 0.75);
             backdrop-filter: blur(12px);
             -webkit-backdrop-filter: blur(12px);
             padding: 26px 22px;
@@ -142,7 +142,7 @@
 
         .btn-equal {
             grid-row: span 2;
-            height: 73px;
+            height: 72px;
             background: #279ba8;
             color: #0a1d24;
             font-size: 3rem;
